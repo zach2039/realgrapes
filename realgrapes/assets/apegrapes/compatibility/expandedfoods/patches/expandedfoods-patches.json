@@ -1,0 +1,1227 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/transitionablePropsByType",
+	"value": {
+		"*-*grapes": [{
+			"type": "Perish",
+			"freshHours": { "avg": 1440 },
+			"transitionHours": { "avg": 12 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 0.25
+		}]		
+	},
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/transitionablePropsByType/*",
+	"path": "/temp",
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/temp",
+	"path": "/transitionablePropsByType/*",
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/guiTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": { "x": 83, "y": -103, "z": -55 },
+			"origin": { "x": 0.53, "y": 0.05, "z": 0.53 },
+			"scale": 2.6
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/tpHandTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": -1.5, "y": -1.75, "z": -1.5 },
+			"rotation": { "x": 180, "y": -124, "z": 54 },
+			"scale": 0.4
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/groundTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0.05, "z": 0 },
+			"rotation": { "x": 0, "y": 0, "z": 0 },
+			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
+			"scale": 2.3
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/onDisplayTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0.0, "y": -0.075, "z": 0.05 },
+			"scale": 0.8
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/attributes/onDisplayTransformByType/*",
+	"path": "/temp",
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/temp",
+	"path": "/attributes/onDisplayTransformByType/*",
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": {
+		"*-redgrapes": { "base": "game:item/food/fruit/redgrapes" },
+		"*-greengrapes": { "base": "game:item/food/fruit/greengrapes" }
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/transitionablePropsByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": [{
+            "type": "Perish",
+            "freshHours": { "avg": 96 },
+            "transitionHours": { "avg": 12 },
+            "transitionedStack": { "type": "item", "code": "game:rot" },
+            "transitionRatio": 0.25
+        },{
+			"type": "Dry",
+			"freshHours": { "avg": 0 },
+			"transitionHours": { "avg": 72 },
+			"transitionedStack": { "type": "item", "code": "expandedfoods:dryfruit-{fruit}" },
+			"transitionRatio": 1
+		}
+        ]
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/transitionablePropsByType/*",
+	"path": "/temp",
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/temp",
+	"path": "/transitionablePropsByType/*",
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/guiTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": { "x": 83, "y": -103, "z": -55 },
+			"origin": { "x": 0.53, "y": 0.05, "z": 0.53 },
+			"scale": 2.6
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/tpHandTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": -1.5, "y": -2.15, "z": -1.7 },
+			"rotation": { "x": 180, "y": -65, "z": 18 }
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/groundTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0.05, "z": 0 },
+			"rotation": { "x": 0, "y": 0, "z": 0 },
+			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
+			"scale": 2.3
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/F/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/grid/dehydratedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/onDisplayTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0.0, "y": -0.075, "z": 0.05 },
+			"scale": 0.8
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/attributes/onDisplayTransformByType/*",
+	"path": "/temp",
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/temp",
+	"path": "/attributes/onDisplayTransformByType/*",
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": {
+		"*-redgrapes": { "base": "game:item/food/dryfruit/redgrapes" },
+		"*-greengrapes": { "base": "game:item/food/dryfruit/greengrapes" }
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/transitionablePropsByType",
+	"value": {
+		"*-*grapes": [{
+			"type": "Perish",
+			"freshHours": { "avg": 1440 },
+			"transitionHours": { "avg": 12 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 0.25
+		}]		
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/transitionablePropsByType/*",
+	"path": "/temp",
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "move",
+	"frompath": "/temp",
+	"path": "/transitionablePropsByType/*",
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/guiTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": { "x": 83, "y": -103, "z": -55 },
+			"origin": { "x": 0.53, "y": 0.05, "z": 0.53 },
+			"scale": 2.6
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/tpHandTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": -1.5, "y": -2.15, "z": -1.7 },
+			"rotation": { "x": 180, "y": -65, "z": 18 }
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/groundTransformByType",
+	"value": {
+		"@*-(redgrapes|greengrapes)": {
+			"translation": { "x": 0, "y": 0.05, "z": 0 },
+			"rotation": { "x": 0, "y": 0, "z": 0 },
+			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
+			"scale": 2.3
+		}
+	},
+	"file": "expandedfoods:itemtypes/food/dryfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/variantgroups/0/states",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:itemtypes/food/gelatin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/inPiePropertiesByType",
+	"value": {
+			"*-redgrapes": { "texture": "game:item/gelatin/redgrapes", "partType": "Filling" },
+			"*-greengrapes": { "texture": "game:item/gelatin/greengrapes", "partType": "Filling" }
+	},
+	"file": "expandedfoods:itemtypes/food/gelatin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/nutritionPropsByType",
+	"value": {
+			"*-redgrapes": { "saturation": 230, "health": 3, "foodcategory": "Fruit" },
+			"*-greengrapes": { "saturation": 230, "health": 3, "foodcategory": "Fruit" }
+	},
+	"file": "expandedfoods:itemtypes/food/gelatin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "replace",
+	"path": "/attributes/waterTightContainerProps/nutritionPropsPerLitreByType",
+	"value": {
+			"@*-(plain|birch|maple|honey|apple|blueberry|cranberry|redcurrant|whitecurrant|blackcurrant|saguaro|pineapple|cherry|peach|pear|orange|mango|breadfruit|lychee|pomegranate|achacha|apricot|beautyberry|bitternightshade|blacknightshade|blacknightshadeunripe|blueraspberry|bluetongue|brambleberry|bunchberry|bushlawyer|cashewapple|cheeseberry|cherryplum|citron|cloudberry|cocoa|coralbead|creepingpine|crowberry|crowseye|dogrose|elderberry|engkala|falseorange|falsestrawberry|feijoa|fig|fingerlime|flaxlily|foxgrape|fractureberry|gardenstrawberry|gooseberry|guajava|hawthorn|honeypots|honeysuckle|huckleberry|husktomato|illawarra|jujube|juniper|kakaha|kawakawa|knyazberry|kumquat|lemonaspen|lillypillypink|lingonberry|loquat|midyimberry|mingimingi|munthari|naranjilla|numnum|pandanbits|pilo|pineheath|pittedbeachalmond|pittedchinaberry|pokeberry|pomelo|pricklyheath|purpleplum|quince|raspberry|redgrape|redquandong|roseapple|rowanberry|rubysaltbush|sallowthorn|seamango|silvernettle|snowberry|spindle|strawberry|sumac|turkscap|ugni|virgingrape|whitegrape|wolfberry|redgrapes|greengrapes)":
+			{ "saturation": 300, "health": 10, "foodcategory": "Dairy" }
+	},
+	"file": "expandedfoods:itemtypes/liquid/yogurt.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/variantgroups/0/states",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:itemtypes/liquid/yogurt.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "game:ciderportion-redgrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "game:ciderportion-greengrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "expandedfoods:strongwineportion-redgrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "expandedfoods:strongwineportion-greengrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "expandedfoods:potentwineportion-redgrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"code": "winevinegar",
+		"sealHours": 336,
+		"ingredients": [ { "type": "item", "code": "expandedfoods:potentwineportion-greengrapes", "litres": 0.1 } ],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 0.1 }
+	},
+	"file": "game:recipes/barrel/winevinegar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"Ingredients": [
+			{
+				"type": "item",
+				"code": "expandedfoods:fruitsyrupportion-redgrapes",
+				"quantity": 10
+			},
+			{
+				"type": "item",
+				"code": "game:fruit-redgrapes",
+				"quantity": 1
+			}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 100,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": {
+				"type": "item",
+				"code": "expandedfoods:candiedfruit-redgrapes",
+				"quantity": 1
+			},
+			"requiresContainer": false
+		}
+	},
+	"file": "expandedfoods:recipes/simmering/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"Ingredients": [
+			{
+				"type": "item",
+				"code": "expandedfoods:fruitsyrupportion-greengrapes",
+				"quantity": 10
+			},
+			{
+				"type": "item",
+				"code": "game:fruit-greengrapes",
+				"quantity": 1
+			}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 100,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": {
+				"type": "item",
+				"code": "expandedfoods:candiedfruit-greengrapes",
+				"quantity": 1
+			},
+			"requiresContainer": false
+		}
+	},
+	"file": "expandedfoods:recipes/simmering/candiedfruit.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"Ingredients": [
+			{
+				"type": "item",
+				"code": "expandedfoods:gelatin-raw",
+				"quantity": 1
+			},
+			{
+				"type": "item",
+				"code": "juiceportion-redgrapes",
+				"quantity": 10
+			},
+			{
+				"type": "item",
+				"code": "waterportion",
+				"quantity": 100
+			}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 450,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": {
+				"type": "item",
+				"code": "expandedfoods:gelatin-redgrapes"
+			},
+			"requiresContainer": false
+		}
+	},
+	"file": "expandedfoods:recipes/simmering/gelatin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0",
+	"value": {
+		"Ingredients": [
+			{
+				"type": "item",
+				"code": "expandedfoods:gelatin-raw",
+				"quantity": 1
+			},
+			{
+				"type": "item",
+				"code": "juiceportion-greengrapes",
+				"quantity": 10
+			},
+			{
+				"type": "item",
+				"code": "waterportion",
+				"quantity": 100
+			}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 450,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": {
+				"type": "item",
+				"code": "expandedfoods:gelatin-greengrapes"
+			},
+			"requiresContainer": false
+		}
+	},
+	"file": "expandedfoods:recipes/simmering/gelatin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/muffindough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/muffindough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/4/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/muffindough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/2/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/3/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/3/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/4/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/4/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/5/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/0/ingredients/5/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/2/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/3/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/3/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/4/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/4/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/2/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/3/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/2/ingredients/3/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/3/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/3/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/3/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/3/ingredients/2/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/3/ingredients/2/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/4/ingredients/1/inputs/0/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/4/ingredients/1/inputs/1/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/4/ingredients/1/inputs/5/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "expandedfoods:recipes/kneading/berrydough.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": { "redgrapesF": { "base": "game:item/gelatin/redgrapes" }, "greengrapesF": { "base": "game:item/gelatin/greengrapes" } },
+	"file": "expandedfoods:itemtypes/food/mixing/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": { "redgrapesO": { "base": "game:item/food/grain/overlays/redgrapes" }, "greengrapesO": { "base": "game:item/food/grain/overlays/greengrapes" } },
+	"file": "expandedfoods:itemtypes/food/mixing/fruitbar.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": { "redgrapes": { "base": "game:item/food/grain/overlays/redgrapes" }, "greengrapes": { "base": "game:item/food/grain/overlays/greengrapes" } },
+	"file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/0/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:yogurt-redgrapes",  "shapeElement": "bowl/yogurt/*", "textureMapping": ["liquid", "yogurtredgrapes"]  }, { "type": "item", "code": "expandedfoods:yogurt-greengrapes",  "shapeElement": "bowl/yogurt/*", "textureMapping": ["liquid", "yogurtgreengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/1/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/1/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dehydratedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dehydratedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/1/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:candiedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:candiedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/2/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/2/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dehydratedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dehydratedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/2/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:candiedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:candiedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/3/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/3/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dehydratedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dehydratedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/4/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/4/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dehydratedfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dehydratedfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/7/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:fruitsyrupportion-redgrapes",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "redgrapessyrup"]  }, { "type": "item", "code": "expandedfoods:fruitsyrupportion-greengrapes",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "greengrapessyrup"]  } ],
+	"file": "expandedfoods:recipes/mixing/yogurtmeal.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/6/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/salad.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/7/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:dryfruit-redgrapes",  "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "fruit-redgrapes"]  }, { "type": "item", "code": "expandedfoods:dryfruit-greengrapes",  "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "fruit-greengrapes"]  } ],
+	"file": "expandedfoods:recipes/mixing/salad.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/ingredients/8/validStacks",
+	"value": [ { "type": "item", "code": "expandedfoods:fruitsyrupportion-redgrapes",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "redgrapessyrup"]  }, { "type": "item", "code": "expandedfoods:fruitsyrupportion-greengrapes",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "greengrapessyrup"]  } ],
+	"file": "expandedfoods:recipes/mixing/salad.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": { "redgrapes": { "base": "game:block/food/pie/fill-redgrapes" }, "greengrapes": { "base": "game:block/food/pie/fill-greengrapes" } },
+	"file": "expandedfoods:itemtypes/food/mixing/gozinaki.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": { "redgrapes": { "base": "game:item/food/grain/overlays/redgrapes" }, "greengrapes": { "base": "game:item/food/grain/overlays/greengrapes" } },
+	"file": "expandedfoods:itemtypes/food/mixing/muffin.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/expandedNutritionPropsByType/*-raw",
+	"value": { "game:fruit-redgrapes" : { "saturation": 60, "foodcategory": "Fruit" }, "game:fruit-greengrapes" : { "saturation": 60, "foodcategory": "Fruit" } },
+	"file": "expandedfoods:itemtypes/food/mixing/pemmican.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/expandedNutritionPropsByType/*-raw",
+	"value": { "game:fruit-redgrapes" : { "saturation": 60, "foodcategory": "Fruit" }, "game:fruit-greengrapes" : { "saturation": 60, "foodcategory": "Fruit" } },
+	"file": "expandedfoods:itemtypes/food/mixing/pemmicanfish.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "expandedfoods" }]
+}
+]

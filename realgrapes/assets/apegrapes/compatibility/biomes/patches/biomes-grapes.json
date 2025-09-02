@@ -1,0 +1,22 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/BlockPatchBiomes",
+	"value": {
+	        "*-*grapes-*": {
+            "biorealm": [
+                "pacific nearctic",
+                "atlantic nearctic",
+                "atlantic palearctic",
+                "central palearctic",
+                "eastern palearctic"
+            ],
+            "bioriver": "both"
+        }
+	},
+	"file": "biomes:config/biomes2.json",
+	"side": "server",
+    "dependsOn": [{ "modid": "biomes" }]
+}
+]

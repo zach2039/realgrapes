@@ -1,0 +1,11 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/variantgroups/1/states",
+	"value": ["redgrapes","greengrapes"],
+	"file": "wildfarmingrevival:blocktypes/plant/wildplant-bigberrybush.json",
+	"side": "server",
+	"dependsOn": [{ "modid": "wildfarmingrevival"}]
+}
+]

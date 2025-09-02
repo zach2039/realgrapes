@@ -1,0 +1,10 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/variants",
+	"value": [ { "code": "redgrapes" }, { "code": "greengrapes" } ],
+	"file": "game:worldproperties/block/fruit.json",
+	"side": "server"
+}
+]

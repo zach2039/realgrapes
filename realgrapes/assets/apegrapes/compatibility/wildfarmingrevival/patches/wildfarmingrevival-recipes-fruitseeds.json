@@ -1,0 +1,11 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/1/ingredients/H/allowedVariants",
+	"value": ["redgrapes","greengrapes"],
+	"file": "wildfarmingrevival:recipes/grid/fruitseeds.json",
+	"side": "server",
+	"dependsOn": [{ "modid": "wildfarmingrevival"}]
+}
+]

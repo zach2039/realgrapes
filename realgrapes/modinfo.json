@@ -1,0 +1,15 @@
+{
+  "type": "content",
+  "modid": "apegrapes",
+  "name": "Grapes and wine",
+  "description" : "Adds grapes and grape vines/bushes",
+  "authors": ["xXx_Ape_xXx"],
+  "contributors": [""],
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "version": "1.3.0",
+  "dependencies": {
+	"game": "1.21.0"
+  }
+}

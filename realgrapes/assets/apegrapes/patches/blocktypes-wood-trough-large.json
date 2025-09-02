@@ -1,0 +1,13 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/textures",
+	"value": {
+		"contents-pressedmash-redgrapes": { "base": "block/food/pie/fill-redgrapes", "overlays": ["block/wood/trough/large/shadow"] },
+		"contents-pressedmash-greengrapes": { "base": "block/food/pie/fill-greengrapes", "overlays": ["block/wood/trough/large/shadow"] }
+	},
+	"file": "game:blocktypes/wood/trough-large.json",
+	"side": "server"
+}
+]
